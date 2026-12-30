@@ -10,3 +10,14 @@ Criadas como tarefas agendadas do Claude Code (claude.ai/code), rodando neste re
 
 Prompt da rotina de segunda:
 > Use o agente diretor e a skill plano-semanal para montar o plano de conteúdo desta semana da BIOS. Salve o arquivo, faça commit numa branch `plano/AAAA-MM-DD` e me resuma os 5 posts para aprovação. Não publique nada.
+
+## Agentes autônomos (desde 30/12/2026)
+
+| Agente | Quando (Fortaleza) | O que faz sozinho | O que depende de gente |
+|---|---|---|---|
+| `cacador` | Segunda a sábado, de manhã | Acha empresas e deixa a mensagem pronta no BIOS Vendas, aba Chamar | Pedro lê e envia |
+| `gerente` | Todo dia, à noite | Manda o resumo do dia | Mathias lê |
+| `melhoria` | Domingo | Ajusta a estratégia do caça-clientes pelo que deu resposta | Mathias aprova mudança maior |
+| `diretor` + `conteudo` | Segunda | Plano de posts da semana | Mathias aprova |
+
+Os dados ficam no KV privado da BIOS, nunca neste repositório, que é público.
