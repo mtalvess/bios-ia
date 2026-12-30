@@ -27,7 +27,7 @@
 6. **Este repositório é público.** Nunca grave aqui telefone, lead, cliente, venda, senha ou chave.
 
 ## Mapa do repositório
-- `.claude/agents/`: a equipe (diretor, conteudo, designer, video, dev-sites, comercial, relatorios) e os agentes que rodam sozinhos (cacador, gerente, melhoria).
+- `.claude/agents/`: a equipe (diretor, conteudo, designer, video, dev-sites, comercial, relatorios) e os agentes que rodam sozinhos (cacador, gerente, melhoria, ideias).
 - `.claude/skills/`: receitas repetíveis (reels narrados, filme de marca, convite animado, site de cardápio, plano semanal).
 - `modelos/`: código-fonte dos modelos já produzidos (reels, filme, convite, criativos).
 - `automacoes/`: tarefas agendadas, ManyChat, prompts de rotina.

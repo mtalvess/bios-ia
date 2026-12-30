@@ -18,6 +18,7 @@ Prompt da rotina de segunda:
 | `cacador` | Segunda a sábado, de manhã | Acha empresas e deixa a mensagem pronta no BIOS Vendas, aba Chamar | Pedro lê e envia |
 | `gerente` | Todo dia, à noite | Manda o resumo do dia | Mathias lê |
 | `melhoria` | Domingo | Ajusta a estratégia do caça-clientes pelo que deu resposta | Mathias aprova mudança maior |
+| `ideias` | 8h27, 14h27 e 20h27 | Lê a aba Ideias do BIOS Vendas e devolve o plano | Mathias e Pedro aprovam |
 | `diretor` + `conteudo` | Segunda | Plano de posts da semana | Mathias aprova |
 
 Os dados ficam no KV privado da BIOS, nunca neste repositório, que é público.
