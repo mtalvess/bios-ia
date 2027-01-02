@@ -1,19 +1,21 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2027-01-02 13:43:28_  ·  branch: `n/a`
+_Updated: 2027-01-02 13:43:54_  ·  branch: `claude/melhoria-sessao-2027-01-02`
 
 ## Uncommitted changes
 ```
-?? .anchor/
+ M .anchor/session-state.md
 ```
 
 Diff stat:
 ```
-
+ .anchor/session-state.md | 22 ++--------------------
+ 1 file changed, 2 insertions(+), 20 deletions(-)
 ```
 
 ## Recent commits
 ```
+1db4bef Registro automático da sessão do agente melhoria (02/01/2027)
 b6cb6cd Merge pull request #1 from mtalvess/agentes-autonomos
 4bc3e54 Agentes autônomos: caça-clientes, gerente e melhoria
 baf6cf3 Atalho abre maximizado
@@ -21,7 +23,6 @@ baf6cf3 Atalho abre maximizado
 ed25885 Escritório v3: clientes, financeiro, agenda, entregas, revisor e uso da IA
 a32ec0c BIOS IA para computador: app Electron com Claude, dados locais e instalador Windows
 3dbb8cd Escritório BIOS IA para Cloudflare Pages: site, API, banco D1 e Diretor com Claude
-1e33728 Escritório v2: cenário detalhado, abas, painel do agente, arrastar e soltar
 ```
 
 ## Resume
